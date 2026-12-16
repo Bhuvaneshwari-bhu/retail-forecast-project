@@ -161,3 +161,4 @@
 {"timestamp": "2026-12-13T21:08:03.061418+00:00", "reason": "Scheduled GitHub Actions drift check (2026-12-13T21:08:00Z)", "n_new_rows": 9000, "n_val_rows": 2700, "old_model_wape": 0.227, "candidate_wape": 0.227, "decision": "rejected"}
 {"timestamp": "2026-12-15T00:57:10.378261+00:00", "reason": "Scheduled GitHub Actions drift check (2026-12-15T00:57:08Z)", "n_new_rows": 9000, "n_val_rows": 2700, "old_model_wape": 0.227, "candidate_wape": 0.227, "decision": "rejected"}
 {"timestamp": "2026-12-16T02:01:51.795999+00:00", "reason": "Scheduled GitHub Actions drift check (2026-12-16T02:01:49Z)", "n_new_rows": 9000, "n_val_rows": 2700, "old_model_wape": 0.227, "candidate_wape": 0.227, "decision": "rejected"}
+{"timestamp": "2026-12-16T16:51:41.651314+00:00", "reason": "Scheduled GitHub Actions drift check (2026-12-16T16:51:39Z)", "n_new_rows": 9000, "n_val_rows": 2700, "old_model_wape": 0.227, "candidate_wape": 0.227, "decision": "rejected"}
